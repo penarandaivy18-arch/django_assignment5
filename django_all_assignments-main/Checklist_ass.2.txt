@@ -1,0 +1,12 @@
+Python Version: 3.13.7 (python --version)
+
+virtual Environment(venv): 
+PS C:\Users\Dion Mark\OneDrive\Desktop\django_app> .venv/scripts/activate    
+(.venv) PS C:\Users\Dion Mark\OneDrive\Desktop\django_app>
+
+Django Version: 5.2.6 (python -m Django --version)
+
+Runserver: (python manage.py runserver)
+
+
+

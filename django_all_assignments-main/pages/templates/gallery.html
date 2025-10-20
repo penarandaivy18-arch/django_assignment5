@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}
+    Gallery
+{% endblock title %}
+
+{% block content %}
+    <h1>Gallery</h1>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px;">
+        {% for imgs in images %}
+            <figure>
+                <img src="{% static 'imgs/' %}{{ imgs }}" alt="{{ imgs }}" width="200" height="200">
+            </figure>
+        {% endfor %}
+    </div>
+{% endblock content %}

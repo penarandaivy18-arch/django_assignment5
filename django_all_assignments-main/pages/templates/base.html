@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My website{% endblock title %}</title>
+    <link rel="stylesheet" href=" {% static 'css\site.css' %} ">
+</head>
+<header>
+    <h1>My Website Django</h1>
+</header>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'announcement' %}">Announcement</a>
+        <a href="{% url 'gallery' %}">Gallery</a>
+        <a href="{% url 'books_list' %}">Books List</a>
+        <a href="{% url 'post_list' %}">Posts</a>
+        <a href="{% url 'post_create' %}">Create Post</a>
+    </nav>
+    <main>
+        {% block content %}
+        {% endblock content %}
+    </main>
+
+    <div class="content">
+        <p class="truncated-text">
+            {{ your_text|truncatewords:20 }}
+        </p>
+        <p class="full-text" style="display:none;">
+            {{ your_text }}
+        </p>
+        <button class="toggle-button">Read more</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 My Website</p>
+    </footer>
+    <script src="{% static 'JS/toggle.js' %}"></script>
+</body>
+</html> 

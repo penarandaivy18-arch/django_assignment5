@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}
+    {{ title|title}}
+{% endblock title %}
+
+{% block content %}
+    <h1>Announcement</h1>
+    <h2>Ito na po</h2>
+        <ul>
+            {% for data in featured %}
+                <h3><li>{{ data }}</li></h3>
+            {% endfor %}
+        </ul>
+{% endblock content %}
